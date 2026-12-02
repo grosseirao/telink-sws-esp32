@@ -1,0 +1,10 @@
+# Dumps de flash: podem conter firmware de terceiros e credenciais do aparelho
+*.bin
+*.bin.leitura1
+*.bin.leitura2
+dumps/
+
+# Build
+build/
+__pycache__/
+*.py[cod]

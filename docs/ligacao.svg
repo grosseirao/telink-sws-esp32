@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" width="1100" height="720" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1100" height="720" fill="#fff"/>
+<text x="20" y="36" font-size="24" font-weight="700" fill="#111">telink-sws-esp32 — ligação</text>
+<text x="20" y="60" font-size="14" fill="#555">4 fios diretos, sem resistor. Alvo alimentado pelo 3V3 do ESP32 (nunca 5V).</text>
+<rect x="80" y="170" width="300" height="300" rx="10" fill="#fafafa" stroke="#555" stroke-width="2"/>
+<text x="230" y="300" font-size="26" font-weight="700" fill="#333" text-anchor="middle">TLSR825x</text>
+<text x="230" y="328" font-size="13" fill="#777" text-anchor="middle">módulo ou chip alvo</text>
+<text x="230" y="348" font-size="13" fill="#777" text-anchor="middle">(ex.: Tuya ZTU, ZT3L, TB-03F/04)</text>
+<rect x="370" y="201" width="22" height="18" fill="#d62828" stroke="#111"/>
+<text x="360" y="215" font-size="15" font-weight="700" fill="#d62828" text-anchor="end">VCC 3,3 V</text>
+<rect x="370" y="261" width="22" height="18" fill="#1a9a4a" stroke="#111"/>
+<text x="360" y="275" font-size="15" font-weight="700" fill="#1a9a4a" text-anchor="end">SWS</text>
+<rect x="370" y="321" width="22" height="18" fill="#e07a10" stroke="#111"/>
+<text x="360" y="335" font-size="15" font-weight="700" fill="#e07a10" text-anchor="end">RST</text>
+<rect x="370" y="411" width="22" height="18" fill="#222222" stroke="#111"/>
+<text x="360" y="425" font-size="15" font-weight="700" fill="#222222" text-anchor="end">GND</text>
+<rect x="700" y="90" width="300" height="600" rx="12" fill="#1d1d1d" stroke="#000" stroke-width="2"/>
+<rect x="790" y="120" width="130" height="150" rx="6" fill="#9aa3ad" stroke="#666"/>
+<text x="855" y="195" font-size="15" font-weight="700" fill="#222" text-anchor="middle">ESP32-S3</text>
+<text x="855" y="214" font-size="11" fill="#222" text-anchor="middle">DevKitC-1</text>
+<rect x="762" y="682" width="56" height="34" rx="5" fill="#bbb" stroke="#777" stroke-width="2"/>
+<text x="790" y="734" font-size="12" fill="#333" text-anchor="middle" font-weight="700">COM (UART)</text>
+<rect x="892" y="682" width="56" height="34" rx="5" fill="#bbb" stroke="#777" stroke-width="2"/>
+<text x="920" y="734" font-size="12" fill="#333" text-anchor="middle" font-weight="700">USB</text>
+<rect x="712" y="111" width="18" height="18" fill="#d62828" stroke="#fff" stroke-width="2"/>
+<text x="740" y="125" font-size="14" font-weight="700" fill="#d62828">3V3</text>
+<rect x="714" y="139" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="150" font-size="11" fill="#aaa">3V3</text>
+<rect x="714" y="165" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="176" font-size="11" fill="#aaa">RST</text>
+<rect x="712" y="189" width="18" height="18" fill="#1a9a4a" stroke="#fff" stroke-width="2"/>
+<text x="740" y="203" font-size="14" font-weight="700" fill="#1a9a4a">GPIO4</text>
+<rect x="712" y="215" width="18" height="18" fill="#e07a10" stroke="#fff" stroke-width="2"/>
+<text x="740" y="229" font-size="14" font-weight="700" fill="#e07a10">GPIO5</text>
+<rect x="714" y="243" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="254" font-size="11" fill="#aaa">6</text>
+<rect x="714" y="269" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="280" font-size="11" fill="#aaa">7</text>
+<rect x="714" y="295" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="306" font-size="11" fill="#aaa">15</text>
+<rect x="714" y="321" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="332" font-size="11" fill="#aaa">16</text>
+<rect x="714" y="347" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="358" font-size="11" fill="#aaa">17</text>
+<rect x="714" y="373" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="384" font-size="11" fill="#aaa">18</text>
+<rect x="714" y="399" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="410" font-size="11" fill="#aaa">8</text>
+<rect x="714" y="425" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="436" font-size="11" fill="#aaa">3</text>
+<rect x="714" y="451" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="462" font-size="11" fill="#aaa">46</text>
+<rect x="714" y="477" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="488" font-size="11" fill="#aaa">9</text>
+<rect x="714" y="503" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="514" font-size="11" fill="#aaa">10</text>
+<rect x="714" y="529" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="540" font-size="11" fill="#aaa">11</text>
+<rect x="714" y="555" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="566" font-size="11" fill="#aaa">12</text>
+<rect x="714" y="581" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="592" font-size="11" fill="#aaa">13</text>
+<rect x="714" y="607" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="618" font-size="11" fill="#aaa">14</text>
+<rect x="714" y="633" width="14" height="14" fill="#c9a43a"/>
+<text x="740" y="644" font-size="11" fill="#aaa">5V</text>
+<rect x="712" y="657" width="18" height="18" fill="#222222" stroke="#fff" stroke-width="2"/>
+<text x="740" y="671" font-size="14" font-weight="700" fill="#ffffff">GND</text>
+<text x="721" y="104" font-size="11" fill="#ccc" text-anchor="middle">J1</text>
+<polyline points="712,120 560,120 560,210 392,210" fill="none" stroke="#d62828" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="712,198 600,198 600,270 392,270" fill="none" stroke="#1a9a4a" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="712,224 640,224 640,330 392,330" fill="none" stroke="#e07a10" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="712,666 560,666 560,420 392,420" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round"/>
+<text x="440" y="202" font-size="13" font-weight="700" fill="#d62828">3V3 → VCC</text>
+<text x="440" y="262" font-size="13" font-weight="700" fill="#1a9a4a">GPIO4 → SWS</text>
+<text x="440" y="322" font-size="13" font-weight="700" fill="#e07a10">GPIO5 → RST</text>
+<text x="440" y="412" font-size="13" font-weight="700" fill="#222222">GND → GND</text>
+<text x="20" y="560" font-size="14" fill="#333">• Pinos do ESP32 conforme a DevKitC-1; em clones, confira a serigrafia.</text>
+<text x="20" y="584" font-size="14" fill="#333">• Os GPIOs podem ser trocados em GPIO_SWS / GPIO_RST no firmware.</text>
+<text x="20" y="608" font-size="14" fill="#333">• Desligue o aparelho alvo da rede elétrica antes de ligar os fios.</text>
+</svg>
