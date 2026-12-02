@@ -46,6 +46,12 @@ No ZTU, o SWS é o **pino 4** (borda de cima, 4º a partir da direita) e o RST �
 
 ![Exemplo com o módulo Tuya ZTU](docs/exemplo-tuya-ztu.svg)
 
+### Exemplo real: interruptor touch de 4 teclas (placa US-01Z-04B)
+
+Este é o aparelho em que o gravador foi testado: um interruptor Zigbee touch de 4 teclas com ZTU. O desenho foi feito a partir de uma foto da placa de toque e mostra a posição real de cada pino do ZTU, os pontos de teste A1–A6, o conector CN2 para a placa de relés e os chips de toque U1/U2. A pinagem foi conferida com multímetro (relés, VCC/GND, CN2) e completada com a configuração de fábrica lida do próprio firmware (teclas, LEDs, backlight).
+
+![Placa US-01Z-04B com a pinagem](docs/exemplo-placa-us-01z-04b.svg)
+
 ## Instalação
 
 ### Firmware do ESP32
