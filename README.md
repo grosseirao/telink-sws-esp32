@@ -40,6 +40,12 @@ O método mais conhecido é o [TlsrComProg825x](https://github.com/pvvx/TlsrComP
 - Os GPIOs podem ser trocados em `GPIO_SWS` / `GPIO_RST`, no início do firmware.
 - O ESP32 conversa com o PC pela porta **COM** (UART0) a 2 Mbaud.
 
+### Exemplo: módulo Tuya ZTU
+
+No ZTU, o SWS é o **pino 4** (borda de cima, 4º a partir da direita) e o RST é o **pino 18** (borda de baixo, 4º a partir da esquerda). VCC e GND podem vir dos pinos 14 e 13, ou de pontos de teste da placa onde o módulo está. Esses pinos não têm ponto de teste próprio: os fios vão soldados nas meias-ilhas do módulo.
+
+![Exemplo com o módulo Tuya ZTU](docs/exemplo-tuya-ztu.svg)
+
 ## Instalação
 
 ### Firmware do ESP32
